@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="assets/nexus-dragon.webp"
+       alt="Nexus OS Dragon"
+       width="240">
+</p>
+
+<h1 align="center">NEXUS OS</h1>
 # Nexus OS — Waveshare 2.13-inch E-Paper HAT V4
 
 A practical setup guide for connecting a **Waveshare 2.13-inch E-Paper HAT V4** to a **Raspberry Pi Zero 2 W** and adding it to the Nexus OS web interface.
