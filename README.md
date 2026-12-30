@@ -3,12 +3,6 @@
        alt="Nexus OS Dragon"
        width="240">
 </p>
-
-<h1 align="center">NEXUS OS</h1>
-
-<p align="center">
-  Raspberry Pi Engineering & E-Ink Project
-</p>
 <h1 align="center">NEXUS OS</h1>
 # Nexus OS — Waveshare 2.13-inch E-Paper HAT V4
 
